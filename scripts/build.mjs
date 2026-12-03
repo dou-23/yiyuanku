@@ -3,7 +3,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
-const assetPaths = ['/index.html','/styles.css','/app.js','/assets/mark.svg','/assets/model.svg'];
+const assetPaths = ['/index.html','/styles.css','/app.js','/cloud-config.js','/cloud.js','/vendor/supabase.min.js','/assets/mark.svg','/assets/model.svg','/assets/landing-overview.png','/assets/landing-tryon.png','/assets/landing-decompose.png','/assets/landing-closet.png'];
 const embedded = {};
 for (const pathname of assetPaths) {
   embedded[pathname] = (await readFile(resolve(root, 'public', pathname.slice(1)))).toString('base64');
